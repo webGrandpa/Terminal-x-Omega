@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal X-Omega | Intergalactic Spaceport</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="warp-overlay"></div>
+        <div class="header-content">
+            <h1>TERMINAL X-OMEGA</h1>
+            <p>GATEWAY TO THE OUTER RIM SECTOR</p>
+            <div class="status-bar">
+                <span>SYSTEM: ONLINE</span>
+                <span class="blink">TRAFFIC: HEAVY</span>
+                <span>TEMP: -270°C</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="destinations">
+            <h2>POPULAR FLIGHT PATHS</h2>
+            <div class="grid-wrapper">
+                
+                <article>
+                    <figure>
+                        <img src="assets/dest_kepler.jpeg" alt="Kepler-186f">
+                        <figcaption>
+                            <h3>KEPLER-186f</h3>
+                            <p>The Crimson Garden World.</p>
+                        </figcaption>
+                    </figure>
+                    <div class="card-details">
+                        <span>Class: Habitable</span>
+                        <button>BOOK PASSAGE</button>
+                    </div>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="assets/dest_titan.jpeg" alt="Titan Station">
+                        <figcaption>
+                            <h3>TITAN STATION</h3>
+                            <p>Heavy Industrial Hub.</p>
+                        </figcaption>
+                    </figure>
+                    <div class="card-details">
+                        <span>Class: Industrial</span>
+                        <button>BOOK PASSAGE</button>
+                    </div>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="assets/dest_nebula.jpeg" alt="Nebula Resort">
+                        <figcaption>
+                            <h3>NEBULA RESORT</h3>
+                            <p>Luxury in the Clouds.</p>
+                        </figcaption>
+                    </figure>
+                    <div class="card-details">
+                        <span>Class: Luxury</span>
+                        <button>BOOK PASSAGE</button>
+                    </div>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="assets/dest_blackhole.jpeg" alt="Event Horizon">
+                        <figcaption>
+                            <h3>EVENT HORIZON</h3>
+                            <p>The Edge of Reality.</p>
+                        </figcaption>
+                    </figure>
+                    <div class="card-details">
+                        <span>Class: Extreme</span>
+                        <button>BOOK PASSAGE</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="schedule">
+            <div class="hologram-overlay">
+                <h2>LIVE DEPARTURE BOARD</h2>
+                <table>
+                    <caption>REAL-TIME WARP GATE STATUS</caption>
+                    <thead>
+                        <tr>
+                            <th>FLIGHT</th>
+                            <th>DESTINATION</th>
+                            <th>GATE</th>
+                            <th>TIME</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>XO-99</td>
+                            <td>PROXIMA CENTAURI</td>
+                            <td>A-12</td>
+                            <td>08:00</td>
+                            <td class="status-go">BOARDING</td>
+                        </tr>
+                        <tr>
+                            <td>TR-45</td>
+                            <td>TITAN STATION</td>
+                            <td>B-04</td>
+                            <td>08:15</td>
+                            <td class="status-wait">FUELING</td>
+                        </tr>
+                        <tr>
+                            <td>GL-88</td>
+                            <td>ANDROMEDA</td>
+                            <td>X-01</td>
+                            <td>09:30</td>
+                            <td class="status-delay">DELAYED</td>
+                        </tr>
+                        <tr>
+                            <td>KP-12</td>
+                            <td>KEPLER-186f</td>
+                            <td>C-09</td>
+                            <td>10:00</td>
+                            <td class="status-go">ON TIME</td>
+                        </tr>
+                        <tr>
+                            <td>VOID-0</td>
+                            <td>UNKNOWN SECTOR</td>
+                            <td>???</td>
+                            <td>--:--</td>
+                            <td class="status-stop">CANCELLED</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="5">SCANNING FOR INCOMING VESSELS...</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section id="booking">
+            <div class="kiosk-interface">
+                <h2>SELF-SERVICE TERMINAL</h2>
+                <form action="#" method="POST">
+                    
+                    <fieldset>
+                        <legend>IDENTITY VERIFICATION</legend>
+                        <label for="name">FULL DESIGNATION</label>
+                        <input type="text" id="name" name="name" placeholder="ENTER NAME" required>
+                        
+                        <label for="id-code">GENETIC ID / PASSPORT</label>
+                        <input type="text" id="id-code" name="id-code" placeholder="XX-0000-XX">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>FLIGHT PARAMETERS</legend>
+                        <label for="destination">TARGET SYSTEM</label>
+                        <input list="planets" id="destination" name="destination" placeholder="SELECT COORDINATES">
+                        <datalist id="planets">
+                            <option value="Kepler-186f">
+                            <option value="Titan Station">
+                            <option value="Nebula Resort">
+                            <option value="Event Horizon">
+                        </datalist>
+
+                        <label for="class">CABIN CLASS</label>
+                        <select id="class" name="class">
+                            <option value="economy">STASIS POD</option>
+                            <option value="business">QUARTERS</option>
+                            <option value="first">ZERO-G SUITE</option>
+                        </select>
+                    </fieldset>
+
+                    <button type="submit">AUTHORIZE CREDIT TRANSFER</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TERMINAL X-OMEGA // OPERATED BY GALACTIC FEDERATION // SAFETY NOT GUARANTEED</p>
+    </footer>
+
+</body>
+</html>
