@@ -179,7 +179,7 @@ button:hover {
 /* --- SCHEDULE (HOLOGRAM TABLE) --- */
 #schedule {
     /* Background Image: The Holographic Screen */
-    background: url('../assets/hologram_screen.jpeg') no-repeat center center/cover;
+    background: url('./assets/hologram_screen.jpeg') no-repeat center center/cover;
     padding: 100px 20px;
     position: relative;
     min-height: 100vh;
@@ -255,7 +255,7 @@ td {
 /* --- BOOKING (KIOSK FORM) --- */
 #booking {
     /* Background Image: The Kiosk */
-    background: url('../assets/kiosk_machine.jpeg') no-repeat center center/cover;
+    background: url('./assets/kiosk_machine.jpeg') no-repeat center center/cover;
     padding: 100px 20px;
     min-height: 90vh;
     display: flex;
